@@ -1,2 +1,2 @@
 # python-for-de
-HW №2
+см homework.ipynb
